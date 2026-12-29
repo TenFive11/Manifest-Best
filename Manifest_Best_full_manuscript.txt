@@ -1,4 +1,4 @@
-﻿
+
 
 
 
@@ -88,7 +88,7 @@ Natural Order
 Getting to Best  
 
 The Invisible Market  
-			The Ethoshpere
+			The Ethosphere
 			The Good 
 			The Market Ethonomy 
 

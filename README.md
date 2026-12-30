@@ -46,6 +46,16 @@ SHA-256 of the stamped files, with the Bitcoin blocks that confirm each stamp:
 
 The Bitcoin OpenTimestamps proof files (`.ots`) are in `proofs/` as Base64 text copies. `proofs/PROOFS.md` explains how to restore and verify them.
 
+## Current Manifest Best full manuscript — December 30, 2026
+
+The public dedication now uses the numeric code 6 18. The current file supersedes the earlier entries for this filename.
+
+| Stamped file | SHA-256 |
+| --- | --- |
+| `Manifest_Best_full_manuscript.txt` | `0552ec93d8e3225a801a760bb0aec63ac0cc17b660a29f69fea4bf92d8823cdc` |
+
+Fresh proof is pending Bitcoin confirmation. SHA-256 of the decoded proof: `1f0de1396c6e033932c02ef03f3ed9e1c9412bddf9c8214316709160b1a9eead`.
+
 ## Zenodo
 
 Zenodo DOI: [10.5281/zenodo.25757881](https://doi.org/10.5281/zenodo.25757881)

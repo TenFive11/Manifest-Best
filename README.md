@@ -1,7 +1,5 @@
 # Manifest Best
 
-**Private archive. Not released.**
-
 **Author:** Joshua Endsley Klein (ORCID 0009-0005-3361-6930)
 
 ## What it is
@@ -26,13 +24,12 @@ Open the `.txt` files in any text editor. `Manifest_Best_full_manuscript.txt` is
 
 ## License
 
-Free for research and non-commercial use, with attribution (`CC-BY-NC-SA-4.0` for text and media, `PolyForm-Noncommercial-1.0.0` for code). See `LICENSE.md` (Master IP and Unified License Policy, v2) and `COMMERCIAL-LICENSE.md`.
+**Research / Proof-Only Public Release (No Commercial License).**
 
-## Commercial license
+Free for academic research, scholarly review, verification, and non-commercial use with attribution under `CC-BY-NC-SA-4.0`. No commercial license is offered for this repository. See `LICENSE.md`.
 
-Any commercial use needs a paid commercial license from Joshua Endsley Klein (ORCID 0009-0005-3361-6930). Businesses under $1,000,000 yearly revenue pay $5,000 a year plus 3% of revenue derived from the work. Larger companies pay $15,000 a year plus 5%. The yearly fee is paid through the PayPal links in `COMMERCIAL-LICENSE.md`, and the percentage is billed by yearly invoice. All payments go to Triple Dog Dare LLC DBA Thunk.
-
-Licensing inquiries: my.name.is.tru3@gmail.com
+- **Contact:** `joshua.endsley.klein@gmail.com`
+- **Author & Publications:** Joshua Endsley Klein — [joshuaendsleyklein.substack.com](https://joshuaendsleyklein.substack.com) | ORCID [0009-0005-3361-6930](https://orcid.org/0009-0005-3361-6930)
 
 ## Proof
 

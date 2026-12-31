@@ -55,4 +55,4 @@ Fresh proof is pending Bitcoin confirmation. SHA-256 of the decoded proof: `1f0d
 
 ## Zenodo
 
-Zenodo DOI: [10.5281/zenodo.25757881](https://doi.org/10.5281/zenodo.25757881)
+Zenodo DOI: [10.5281/zenodo.25797146](https://doi.org/10.5281/zenodo.25797146)

@@ -10,6 +10,6 @@ This repository is released strictly for **public research, scholarly review, ve
 - **No Commercial License Offered:** This repository is a Research / Proof-Only public release. No commercial license is granted or offered for this repository.
 - **Succession:** Upon deactivation of Joshua Endsley Klein, 100% of IP rights flow to `15-18-11`, and 100% of creative content legacy income streams flow to `6-18`.
 
-- **Contact:** `joshua.endsley.klein@gmail.com`
+- **Contact:** **Triple Dog Dare LLC DBA Thunk** — [license and invoice request form](https://thunk-rgt.pages.dev/license?invoice=contact#invoice-request) (backup: [AWS form](https://jnq5pwrp6gklfzuksr5xdusnty0eayfa.lambda-url.us-east-1.on.aws/)).
 - **Publications:** [joshuaendsleyklein.substack.com](https://joshuaendsleyklein.substack.com)
 - **ORCID:** [0009-0005-3361-6930](https://orcid.org/0009-0005-3361-6930)

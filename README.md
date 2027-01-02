@@ -28,7 +28,7 @@ Open the `.txt` files in any text editor. `Manifest_Best_full_manuscript.txt` is
 
 Free for academic research, scholarly review, verification, and non-commercial use with attribution under `CC-BY-NC-SA-4.0`. No commercial license is offered for this repository. See `LICENSE.md`.
 
-- **Contact:** `joshua.endsley.klein@gmail.com`
+- **Contact:** **Triple Dog Dare LLC DBA Thunk** — [license and invoice request form](https://thunk-rgt.pages.dev/license?invoice=contact#invoice-request) (backup: [AWS form](https://jnq5pwrp6gklfzuksr5xdusnty0eayfa.lambda-url.us-east-1.on.aws/)).
 - **Author & Publications:** Joshua Endsley Klein — [joshuaendsleyklein.substack.com](https://joshuaendsleyklein.substack.com) | ORCID [0009-0005-3361-6930](https://orcid.org/0009-0005-3361-6930)
 
 ## Proof
